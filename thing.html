@@ -1,0 +1,1132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AP Macroeconomics — Complete Master Study Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #0f0e0c;
+  --ink-2: #3d3b35;
+  --ink-3: #6b6860;
+  --paper: #faf8f4;
+  --paper-2: #f0ede6;
+  --paper-3: #e4dfd4;
+  --accent: #c0392b;
+  --accent-2: #e67e22;
+  --blue: #1a5276;
+  --blue-light: #d6eaf8;
+  --green: #1e8449;
+  --green-light: #d5f5e3;
+  --red-light: #fde8e8;
+  --amber-light: #fef9e7;
+  --mono: 'DM Mono', monospace;
+  --serif: 'DM Serif Display', serif;
+  --sans: 'Inter', sans-serif;
+  --r: 6px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: var(--sans);
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 1.75;
+  max-width: 940px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 6rem;
+}
+.hero { border-bottom: 2px solid var(--ink); padding-bottom: 2rem; margin-bottom: 2rem; }
+.hero-label { font-family: var(--mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); margin-bottom: .5rem; }
+.hero h1 { font-family: var(--serif); font-size: clamp(1.8rem,4vw,3rem); line-height: 1.1; margin-bottom: .5rem; }
+.hero-sub { font-size: 14px; color: var(--ink-3); font-style: italic; }
+
+/* NAV */
+.unit-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 2.5rem; }
+.unit-btn {
+  font-family: var(--mono); font-size: 11px; letter-spacing: .07em; text-transform: uppercase;
+  padding: 6px 14px; border-radius: 20px; border: 1px solid var(--paper-3);
+  background: var(--paper-2); color: var(--ink-2); text-decoration: none; cursor: pointer;
+  transition: all .15s;
+}
+.unit-btn:hover { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+
+/* UNIT SECTIONS */
+.unit-section { margin-bottom: 4rem; }
+.unit-header {
+  display: flex; align-items: center; gap: 1rem;
+  border-left: 5px solid var(--accent);
+  padding: .75rem 1rem;
+  background: var(--paper-2);
+  border-radius: 0 var(--r) var(--r) 0;
+  margin-bottom: 2rem;
+}
+.unit-num { font-family: var(--mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); }
+.unit-header h2 { font-family: var(--serif); font-size: 1.6rem; color: var(--ink); }
+.unit-header .unit-pct { font-family: var(--mono); font-size: 12px; color: var(--accent); margin-left: auto; white-space: nowrap; }
+
+.section-title { font-family: var(--serif); font-size: 1.25rem; color: var(--blue); margin: 2rem 0 .6rem; padding-bottom: .25rem; border-bottom: 1px solid var(--paper-3); }
+.subsection-title { font-family: var(--sans); font-weight: 600; font-size: .88rem; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-2); margin: 1.5rem 0 .5rem; }
+p { margin-bottom: .9rem; color: var(--ink-2); }
+strong { color: var(--ink); font-weight: 600; }
+
+/* CALLOUTS */
+.callout { border-radius: var(--r); padding: .9rem 1.15rem; margin: 1.2rem 0; border-left: 3px solid; }
+.callout-mechanism { background: var(--blue-light); border-color: var(--blue); }
+.callout-formula { background: var(--paper-2); border-color: var(--ink-3); }
+.callout-pitfall { background: var(--red-light); border-color: var(--accent); }
+.callout-graph { background: var(--green-light); border-color: var(--green); }
+.callout-worked { background: var(--amber-light); border-color: var(--accent-2); }
+.callout-label { font-family: var(--mono); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; font-weight: 500; margin-bottom: .35rem; }
+.callout-mechanism .callout-label { color: var(--blue); }
+.callout-formula .callout-label { color: var(--ink-3); }
+.callout-pitfall .callout-label { color: var(--accent); }
+.callout-graph .callout-label { color: var(--green); }
+.callout-worked .callout-label { color: var(--accent-2); }
+
+/* CHAIN */
+.chain { display: flex; flex-direction: column; gap: .35rem; margin: .75rem 0 1rem; }
+.chain-step { display: flex; align-items: flex-start; gap: .65rem; }
+.chain-num { flex-shrink:0; width:20px; height:20px; border-radius:50%; background:var(--blue); color:#fff; font-family:var(--mono); font-size:10px; display:flex; align-items:center; justify-content:center; margin-top:3px; }
+.chain-arrow { padding-left:26px; font-family:var(--mono); font-size:11px; color:var(--ink-3); line-height:1.4; }
+
+/* TABLES */
+.cmp-table { width:100%; border-collapse:collapse; font-size:13.5px; margin:.8rem 0 1.2rem; }
+.cmp-table th { background:var(--ink); color:var(--paper); font-family:var(--mono); font-size:10.5px; letter-spacing:.07em; text-transform:uppercase; padding:.5rem .85rem; text-align:left; }
+.cmp-table td { padding:.5rem .85rem; border-bottom:1px solid var(--paper-3); vertical-align:top; color:var(--ink-2); font-size:13.5px; }
+.cmp-table tr:nth-child(even) td { background:var(--paper-2); }
+
+/* FORMULA BOX */
+.formula-block { background:var(--ink); color:#e8e4dc; font-family:var(--mono); font-size:12.5px; border-radius:var(--r); padding:.8rem 1.1rem; margin:.6rem 0; line-height:1.9; }
+.formula-block .hi { color:#f39c12; }
+.formula-block .lo { color:#85c1e9; }
+.formula-block .eq { color:#a9dfbf; }
+.formula-block .cm { color:#888; }
+
+/* WORKED PROBLEM */
+.worked-step { display:grid; grid-template-columns:26px 1fr; gap:.35rem .85rem; align-items:start; margin-bottom:.55rem; }
+.worked-n { font-family:var(--mono); font-size:11px; color:var(--accent-2); font-weight:500; padding-top:2px; }
+.worked-text { font-size:13.5px; color:var(--ink-2); line-height:1.65; }
+.worked-math { font-family:var(--mono); font-size:12.5px; color:var(--ink); background:rgba(0,0,0,.06); border-radius:3px; padding:1px 5px; display:inline-block; }
+
+/* PITFALL GRID */
+.pitfall-grid { display:grid; grid-template-columns:1fr 1fr; gap:.85rem; margin:.85rem 0; }
+@media(max-width:580px){.pitfall-grid{grid-template-columns:1fr;}}
+.pitfall-card { border:1px solid #f5c6cb; border-radius:var(--r); padding:.7rem .9rem; background:#fff8f8; }
+.pitfall-card h4 { font-size:11px; font-family:var(--mono); letter-spacing:.05em; text-transform:uppercase; color:var(--accent); margin-bottom:.25rem; }
+.pitfall-card p { font-size:13px; margin:0; }
+
+/* GRAPH */
+.graph-wrap { background:var(--paper-2); border-radius:var(--r); border:1px solid var(--paper-3); padding:1rem; margin:.85rem 0 1.2rem; overflow-x:auto; }
+.graph-caption { font-size:11.5px; color:var(--ink-3); font-style:italic; margin-top:.4rem; text-align:center; }
+
+/* COMPARISON COLUMNS */
+.two-col { display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin:.85rem 0; }
+@media(max-width:580px){.two-col{grid-template-columns:1fr;}}
+.col-card { border-radius:var(--r); padding:.85rem 1rem; font-size:13.5px; }
+.col-expand { background:var(--blue-light); border:1px solid #aed6f1; }
+.col-contract { background:var(--red-light); border:1px solid #f5b7b1; }
+.col-card h4 { font-family:var(--mono); font-size:10.5px; letter-spacing:.08em; text-transform:uppercase; margin-bottom:.5rem; }
+.col-expand h4 { color:var(--blue); }
+.col-contract h4 { color:var(--accent); }
+.col-card li { margin-bottom:.2rem; color:var(--ink-2); list-style:none; padding-left:1rem; position:relative; }
+.col-card li::before { content:"→"; position:absolute; left:0; font-family:var(--mono); font-size:11px; color:var(--ink-3); }
+
+/* MISC */
+hr.rule { border:none; border-top:1px solid var(--paper-3); margin:2rem 0; }
+.hl-blue { background:var(--blue-light); border-radius:2px; padding:0 3px; }
+.hl-red { background:var(--red-light); border-radius:2px; padding:0 3px; }
+.hl-green { background:var(--green-light); border-radius:2px; padding:0 3px; }
+.def-block { border-left:2px solid var(--paper-3); padding-left:1rem; margin:.6rem 0 1rem; }
+.def-term { font-weight:600; color:var(--ink); font-size:14.5px; }
+.def-body { color:var(--ink-2); font-size:13.5px; }
+ul.plain { margin:.4rem 0 .9rem 1.2rem; color:var(--ink-2); font-size:14px; line-height:1.9; }
+ul.plain li { margin-bottom:.1rem; }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-label">AP Macroeconomics · Complete Master Study Guide · All 6 Units</div>
+  <h1>The Perfect-Score Supplement</h1>
+  <div class="hero-sub">Mechanisms · Graph mastery · Formulas with worked examples · Edge cases &amp; pitfalls for every concept</div>
+</div>
+
+<div class="unit-nav">
+  <a class="unit-btn" href="#unit1">Unit 1 — Basic Concepts</a>
+  <a class="unit-btn" href="#unit2">Unit 2 — Measurement</a>
+  <a class="unit-btn" href="#unit3">Unit 3 — National Income</a>
+  <a class="unit-btn" href="#unit4">Unit 4 — Financial Sector</a>
+  <a class="unit-btn" href="#unit5">Unit 5 — Stabilization Policy</a>
+  <a class="unit-btn" href="#unit6">Unit 6 — International</a>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     UNIT 1
+════════════════════════════════════════════════════════════ -->
+<div class="unit-section" id="unit1">
+<div class="unit-header">
+  <div><div class="unit-num">Unit 1 · ~5–10% of exam</div><h2>Basic Economic Concepts &amp; the PPC</h2></div>
+  <div class="unit-pct">~5–10%</div>
+</div>
+
+<h3 class="section-title">Scarcity, Choice &amp; Opportunity Cost</h3>
+<p><strong>Scarcity</strong> is the foundational premise of all economics: unlimited wants, finite resources. Every allocation decision therefore carries an <strong>opportunity cost</strong> — the value of the single best alternative foregone. This is not a sum of all options but specifically the next-best one.</p>
+<p><strong>Explicit costs</strong> are direct monetary payments to outside parties (tuition, rent). <strong>Implicit costs</strong> are the foregone returns on resources you already own (salary you gave up to start a business). <em>Economic profit</em> subtracts both; accounting profit subtracts only explicit costs. A firm earning positive accounting profit may be earning zero or negative economic profit — meaning its resources could earn more elsewhere.</p>
+
+<div class="callout callout-pitfall">
+  <div class="callout-label">⚠ Pitfall — Capital ≠ Money</div>
+  Capital in economics means physical tools of production (machinery, factories, computers). Money is a financial resource used to acquire capital, not a factor itself. Injecting money into an economy does not shift the PPC unless it is used to buy real capital goods or fund technology development.
+</div>
+
+<h3 class="section-title">The Production Possibilities Curve</h3>
+<p>The PPC shows every possible combination of two goods when all resources are <strong>fully employed</strong> and used with maximum productive efficiency, given fixed resources and technology.</p>
+
+<div class="callout callout-mechanism">
+  <div class="callout-label">📐 Why the PPC is Concave — The Precise Mechanism</div>
+  <div class="chain">
+    <div class="chain-step"><div class="chain-num">1</div><div>Resources are <strong>not perfectly substitutable</strong>. Some workers are better at making Good X; some land is better suited to Good Y.</div></div>
+    <div class="chain-arrow">↓</div>
+    <div class="chain-step"><div class="chain-num">2</div><div>When you first shift resources toward Good X, you reassign those <em>least specialized</em> in Good Y — you sacrifice little Y for meaningful gains in X.</div></div>
+    <div class="chain-arrow">↓</div>
+    <div class="chain-step"><div class="chain-num">3</div><div>As you produce more X, you must pull resources increasingly <em>specialized</em> in Good Y, which are poor at making X.</div></div>
+    <div class="chain-arrow">↓</div>
+    <div class="chain-step"><div class="chain-num">4</div><div>Each additional unit of X costs ever-larger sacrifices of Y → rising opportunity cost → the curve bows outward from the origin.</div></div>
+  </div>
+  <p style="margin:.5rem 0 0;font-size:13px;color:var(--ink-3)">A straight-line PPC means constant opportunity cost — resources are perfectly substitutable between uses. The AP exam uses straight lines for simpler math problems.</p>
+</div>
+
+<div class="graph-wrap">
+<svg width="100%" viewBox="0 0 620 340" role="img">
+  <title>PPC with labeled points</title>
+  <desc>Concave PPC showing points on, inside, and outside the curve</desc>
+  <defs><marker id="a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <line x1="60" y1="20" x2="60" y2="305" stroke="#0f0e0c" stroke-width="1.4" marker-end="url(#a1)"/>
+  <line x1="60" y1="305" x2="560" y2="305" stroke="#0f0e0c" stroke-width="1.4" marker-end="url(#a1)"/>
+  <text x="310" y="330" text-anchor="middle" font-family="'Inter',sans-serif" font-size="12" fill="#3d3b35">Capital Goods →</text>
+  <text x="18" y="163" text-anchor="middle" font-family="'Inter',sans-serif" font-size="12" fill="#3d3b35" transform="rotate(-90,18,163)">Consumer Goods →</text>
+  <path d="M 60 55 C 130 60, 360 200, 500 305" stroke="#c0392b" stroke-width="2.5" fill="none"/>
+  <!-- A on curve -->
+  <circle cx="110" cy="88" r="5" fill="#1a5276"/>
+  <text x="120" y="85" font-family="'Inter',sans-serif" font-size="12" font-weight="600" fill="#1a5276">A — on curve (efficient)</text>
+  <!-- B on curve balanced -->
+  <circle cx="270" cy="170" r="5" fill="#1a5276"/>
+  <text x="280" y="167" font-family="'Inter',sans-serif" font-size="12" font-weight="600" fill="#1a5276">B — on curve (efficient)</text>
+  <!-- D inside -->
+  <circle cx="210" cy="230" r="5" fill="#e67e22"/>
+  <text x="220" y="227" font-family="'Inter',sans-serif" font-size="12" font-weight="600" fill="#e67e22">D — inside (inefficient/unemployed)</text>
+  <line x1="210" y1="230" x2="210" y2="172" stroke="#e67e22" stroke-dasharray="4 3" stroke-width="1" marker-end="url(#a1)"/>
+  <!-- E outside -->
+  <circle cx="360" cy="95" r="5" fill="#888"/>
+  <text x="370" y="92" font-family="'Inter',sans-serif" font-size="12" font-weight="600" fill="#888">E — outside (unattainable)</text>
+  <!-- Shifted PPC -->
+  <path d="M 60 30 C 150 38, 440 200, 555 305" stroke="#1e8449" stroke-width="1.5" fill="none" stroke-dasharray="6 4"/>
+  <text x="530" y="275" font-family="'DM Mono',monospace" font-size="11" fill="#1e8449">PPC₂ (shifted out)</text>
+  <text x="483" y="296" font-family="'DM Mono',monospace" font-size="11" fill="#c0392b">PPC₁</text>
+</svg>
+<div class="graph-caption">Fig 1.1 — On the curve = productive efficiency. Inside = idle/misallocated resources. Outside = currently unattainable. PPC₂ shows an outward shift from growth in resources or technology.</div>
+</div>
+
+<table class="cmp-table">
+  <thead><tr><th>Location</th><th>Economic Meaning</th><th>Cause</th><th>Fix</th></tr></thead>
+  <tbody>
+    <tr><td><strong>On PPC</strong></td><td>Full employment + productive efficiency</td><td>Ideal resource deployment</td><td>N/A — already optimal</td></tr>
+    <tr><td><strong>Inside PPC</strong></td><td>Unemployed or misallocated resources</td><td>Recession, cyclical unemployment, inefficiency</td><td>Expansionary policy; better allocation</td></tr>
+    <tr><td><strong>Outside PPC</strong></td><td>Currently impossible</td><td>Not attainable with current capacity</td><td>Outward shift — more resources or better technology</td></tr>
+  </tbody>
+</table>
+
+<h3 class="section-title">PPC Shifts — Mechanisms</h3>
+<p><strong>Outward (growth):</strong> More resources (population, capital stock, natural resources) OR better technology. If technology improves for only one good, the PPC <em>pivots</em> outward on that good's axis — the other intercept stays fixed. If both goods benefit, the whole curve shifts out.</p>
+<p><strong>Inward (decline):</strong> Natural disaster, epidemic, resource depletion, sanctions. A recession does NOT shift the PPC inward — it moves the economy from the curve to a point inside it.</p>
+
+<div class="callout callout-mechanism">
+  <div class="callout-label">📐 Capital Goods Today → Bigger PPC Tomorrow</div>
+  <p style="margin:0">An economy choosing to produce more capital goods today (point A toward the capital axis) sacrifices present consumption but accumulates productive machinery. That capital stock expands future production capacity — the future PPC shifts outward more than if the economy had chosen more consumer goods. This is the economic logic behind infrastructure investment, R&amp;D spending, and developing-nation industrialization.</p>
+</div>
+
+<h3 class="section-title">Comparative Advantage — Formulas &amp; Worked Example</h3>
+
+<div class="formula-block">
+<span class="cm">// Straight-line PPC — opportunity cost from intercepts</span>
+<br>OC of 1 unit Good X = <span class="hi">Y-intercept ÷ X-intercept</span>
+<br>OC of 1 unit Good Y = <span class="hi">X-intercept ÷ Y-intercept</span>
+<br><span class="cm">// These are always reciprocals — use as a check</span>
+<br>
+<br><span class="cm">// Comparative advantage → lower opportunity cost</span>
+<br><span class="cm">// Terms of trade must lie BETWEEN both countries' OC (exclusive)</span>
+</div>
+
+<div class="callout callout-worked">
+  <div class="callout-label">🧮 Worked Problem — Full Comparative Advantage Analysis</div>
+  <table class="cmp-table" style="margin:.5rem 0 .85rem">
+    <thead><tr><th>Country</th><th>Max Wheat</th><th>Max Steel</th></tr></thead>
+    <tbody>
+      <tr><td>Ardenia</td><td>600</td><td>300</td></tr>
+      <tr><td>Borealis</td><td>200</td><td>200</td></tr>
+    </tbody>
+  </table>
+  <div class="worked-step"><div class="worked-n">1</div><div class="worked-text"><strong>Absolute advantage:</strong> Ardenia produces more of both → absolute advantage in both goods. This does NOT determine who should specialize.</div></div>
+  <div class="worked-step"><div class="worked-n">2</div><div class="worked-text"><strong>Opportunity costs:</strong><br>
+    Ardenia: OC wheat = <span class="worked-math">300÷600 = 0.5 steel</span> &nbsp;|&nbsp; OC steel = <span class="worked-math">600÷300 = 2 wheat</span><br>
+    Borealis: OC wheat = <span class="worked-math">200÷200 = 1 steel</span> &nbsp;|&nbsp; OC steel = <span class="worked-math">200÷200 = 1 wheat</span>
+  </div></div>
+  <div class="worked-step"><div class="worked-n">3</div><div class="worked-text"><strong>Comparative advantage:</strong> Lower OC wins.<br>
+    Wheat: Ardenia (0.5) &lt; Borealis (1.0) → <span class="hl-green">Ardenia specializes in wheat</span><br>
+    Steel: Borealis (1.0) &lt; Ardenia (2.0) → <span class="hl-green">Borealis specializes in steel</span>
+  </div></div>
+  <div class="worked-step"><div class="worked-n">4</div><div class="worked-text"><strong>Terms of trade for 1 ton wheat</strong> must satisfy both countries:<br>
+    Ardenia exports wheat only if price &gt; 0.5 steel &nbsp;|&nbsp; Borealis imports wheat only if price &lt; 1.0 steel<br>
+    ∴ Valid terms of trade: <span class="hl-green">0.5 steel &lt; 1 wheat &lt; 1.0 steel</span></div></div>
+</div>
+
+<div class="pitfall-grid">
+  <div class="pitfall-card"><h4>Recession ≠ inward shift</h4><p>A recession moves the economy inside the PPC. The curve itself stays fixed. Only resource loss or tech regress shifts it inward.</p></div>
+  <div class="pitfall-card"><h4>Comparative advantage always splits</h4><p>Each country always has comparative advantage in exactly one good. If opportunity costs are equal, there's no basis for trade.</p></div>
+  <div class="pitfall-card"><h4>One-good tech = pivot, not full shift</h4><p>Tech improving for only one good pivots the PPC on that good's axis. The other intercept is unchanged.</p></div>
+  <div class="pitfall-card"><h4>Terms of trade must be strictly between</h4><p>A price equal to one country's OC leaves that country indifferent — no gain. Valid ToT excludes both boundary values.</p></div>
+</div>
+</div><!-- end unit1 -->
+
+<!-- ════════════════════════════════════════════════════════════
+     UNIT 2
+════════════════════════════════════════════════════════════ -->
+<div class="unit-section" id="unit2">
+<div class="unit-header">
+  <div><div class="unit-num">Unit 2 · ~12–17% of exam</div><h2>Economic Indicators &amp; the Business Cycle</h2></div>
+  <div class="unit-pct">~12–17%</div>
+</div>
+
+<h3 class="section-title">Gross Domestic Product — Two Approaches</h3>
+<p><strong>GDP</strong> is the total market value of all <em>final goods and services</em> produced within a country's borders in a given time period.</p>
+
+<div class="formula-block">
+<span class="cm">// EXPENDITURE APPROACH (most tested)</span>
+<br>GDP = <span class="hi">C</span> + <span class="hi">I</span> + <span class="hi">G</span> + <span class="hi">Xn</span>
+<br><span class="cm">   C = Consumer spending (largest component, ~70% in US)</span>
+<br><span class="cm">   I = Business investment (most volatile component)</span>
+<br><span class="cm">   G = Government spending (NOT transfer payments)</span>
+<br><span class="cm">   Xn = Net exports = Exports − Imports</span>
+<br>
+<br><span class="cm">// INCOME APPROACH</span>
+<br>GDP = <span class="lo">R</span> + <span class="lo">W</span> + <span class="lo">I</span> + <span class="lo">P</span>
+<br><span class="cm">   R = Rent, W = Wages, I = Interest, P = Profit</span>
+</div>
+
+<div class="callout callout-pitfall">
+  <div class="callout-label">⚠ What is NOT Included in GDP</div>
+  <ul class="plain" style="margin:.3rem 0 0">
+    <li><strong>Transfer payments</strong> (Social Security, welfare) — no production occurs, money just moves</li>
+    <li><strong>Second-hand/used goods sales</strong> — already counted when first produced</li>
+    <li><strong>Financial transactions</strong> (stock trades, bond purchases) — no new production</li>
+    <li><strong>Intermediate goods</strong> — only final goods count (avoid double-counting)</li>
+    <li><strong>Underground/illegal economy</strong> — not measured</li>
+    <li><strong>Household production</strong> (cooking, childcare at home) — not measured</li>
+  </ul>
+</div>
+
+<div class="callout callout-pitfall">
+  <div class="callout-label">⚠ GDP vs. GNP — A Tested Distinction</div>
+  <p style="margin:0"><strong>GDP</strong> = production within borders regardless of who owns the resources. A Toyota factory in Kentucky contributes to US GDP. <strong>GNP</strong> = production by a country's nationals regardless of where located. An American working in Germany contributes to US GNP but German GDP. The AP exam occasionally asks which measure is affected by a specific scenario.</p>
+</div>
+
+<h3 class="section-title">Real vs. Nominal GDP</h3>
+<p><strong>Nominal GDP</strong> uses current-year prices — it can rise simply because prices rose, even if output didn't change. <strong>Real GDP</strong> adjusts for inflation using a base year, isolating actual changes in output volume.</p>
+
+<div class="formula-block">
+Real GDP = <span class="hi">Nominal GDP ÷ GDP Deflator × 100</span>
+<br>
+<br><span class="cm">// If nominal GDP rose 10% and deflator rose 10%: Real GDP is unchanged</span>
+<br><span class="cm">// If nominal GDP rose 10% and deflator rose 4%: Real GDP rose ~5.8%</span>
+<br>
+<br>GDP Deflator = <span class="lo">(Nominal GDP ÷ Real GDP) × 100</span>
+<br>
+<br>Per Capita GDP = <span class="hi">GDP ÷ Population</span>
+</div>
+
+<div class="callout callout-worked">
+  <div class="callout-label">🧮 Worked Problem — Real GDP Calculation</div>
+  <div class="worked-step"><div class="worked-n">Q</div><div class="worked-text">Nominal GDP = $22 trillion. GDP Deflator = 110. What is Real GDP? By what percentage did the price level rise from base year?</div></div>
+  <div class="worked-step"><div class="worked-n">1</div><div class="worked-text">Real GDP = Nominal GDP ÷ GDP Deflator × 100 = <span class="worked-math">$22T ÷ 110 × 100 = $20 trillion</span></div></div>
+  <div class="worked-step"><div class="worked-n">2</div><div class="worked-text">Price level rose from base (100) to 110 → <span class="worked-math">(110−100)÷100 × 100 = 10%</span> inflation since base year</div></div>
+  <div class="worked-step"><div class="worked-n">3</div><div class="worked-text">The $2T difference between nominal and real GDP is entirely explained by price increases, not new output.</div></div>
+</div>
+
+<h3 class="section-title">Consumer Price Index (CPI) &amp; Inflation</h3>
+
+<div class="formula-block">
+CPI = <span class="hi">(Cost of Market Basket in Current Year ÷ Cost of Market Basket in Base Year) × 100</span>
+<br>
+<br>% Change in CPI = <span class="lo">(Ending CPI − Beginning CPI) ÷ Beginning CPI × 100</span>
+<br>
+<br><span class="cm">// Inflation Rate = % change in CPI from one period to the next</span>
+<br>
+<br>Real Rate ≈ <span class="eq">Nominal Rate − Expected Inflation Rate</span>  <span class="cm">(Fisher Approximation)</span>
+</div>
+
+<table class="cmp-table">
+  <thead><tr><th>Type of Inflation</th><th>Cause</th><th>Mechanism</th><th>AD-AS graph</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Demand-Pull</strong></td><td>Excess aggregate demand ("too many dollars chasing too few goods")</td><td>C, I, G, or Xn increases → AD shifts right → price level rises</td><td>AD shifts right along SRAS → higher P and higher RGDP</td></tr>
+    <tr><td><strong>Cost-Push</strong></td><td>Rising input costs (oil price shock, wage increases)</td><td>Higher production costs → SRAS shifts left → price level rises even as output falls</td><td>SRAS shifts left → stagflation: higher P, lower RGDP</td></tr>
+  </tbody>
+</table>
+
+<h3 class="section-title">Who Inflation Hurts &amp; Helps</h3>
+<table class="cmp-table">
+  <thead><tr><th>Group</th><th>Effect</th><th>Why</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Borrowers (debtors)</strong></td><td>Helped by unanticipated inflation</td><td>Repay loans with dollars worth less in real terms</td></tr>
+    <tr><td><strong>Lenders (creditors)</strong></td><td>Hurt by unanticipated inflation</td><td>Receive repayments of lower real value than lent</td></tr>
+    <tr><td><strong>Fixed-income earners</strong></td><td>Hurt</td><td>Nominal income stays fixed; real purchasing power falls</td></tr>
+    <tr><td><strong>Holders of real assets</strong></td><td>Generally helped</td><td>Asset prices tend to rise with inflation</td></tr>
+    <tr><td><strong>Government</strong></td><td>Often helped</td><td>Tax revenues rise with nominal incomes; debt repaid in cheaper dollars</td></tr>
+  </tbody>
+</table>
+
+<h3 class="section-title">Unemployment — Four Types with Mechanisms</h3>
+
+<div class="formula-block">
+Labor Force = <span class="hi">Employed + Unemployed</span>  <span class="cm">(those 16+ willing and able to work)</span>
+<br>Unemployment Rate = <span class="hi">Unemployed ÷ Labor Force × 100</span>
+<br>Labor Force Participation Rate = <span class="hi">Labor Force ÷ Working-Age Population × 100</span>
+<br>
+<br><span class="cm">// Natural Rate of Unemployment (NRU) = Frictional + Structural</span>
+<br><span class="cm">// Full employment exists when actual rate = NRU (cyclical = 0)</span>
+</div>
+
+<table class="cmp-table">
+  <thead><tr><th>Type</th><th>Definition &amp; Mechanism</th><th>Example</th><th>Curable by macro policy?</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Frictional</strong></td><td>Temporary job-searching between positions. Workers voluntarily between jobs or entering the market. Exists even in a healthy economy because matching takes time.</td><td>Recent grad searching for first job; worker who quit to find better pay</td><td>No — it is voluntary and healthy; faster job-matching services can reduce it marginally</td></tr>
+    <tr><td><strong>Structural</strong></td><td>Skills mismatch: what workers can do ≠ what employers need. Caused by technology changes, industry shifts, geographic mismatch. Permanent-ish without retraining.</td><td>Coal miner whose mine closed due to automation; typist replaced by word processors</td><td>No — requires supply-side policies: retraining, education, relocation subsidies</td></tr>
+    <tr><td><strong>Seasonal</strong></td><td>Predictable, recurring unemployment tied to the time of year. Not considered a problem — expected in affected industries.</td><td>Ski instructors in summer; farm workers in winter; retail workers after holiday season</td><td>No — it is expected and temporary by definition</td></tr>
+    <tr><td><strong>Cyclical</strong></td><td>Unemployment caused by insufficient aggregate demand during economic downturns. The difference between actual unemployment rate and the NRU. Goes to zero at full employment.</td><td>Factory worker laid off when consumer spending collapses in a recession</td><td><strong>Yes</strong> — this is exactly what fiscal and monetary policy target</td></tr>
+  </tbody>
+</table>
+
+<div class="callout callout-pitfall">
+  <div class="callout-label">⚠ Pitfall — The Unemployment Rate Understates True Unemployment</div>
+  <p style="margin:0">The official rate counts only those <em>actively searching</em> for work. It misses: <strong>discouraged workers</strong> (gave up looking — not in labor force), <strong>underemployed workers</strong> (part-time wanting full-time, or overqualified for their job), and the <strong>marginally attached</strong> (want work but haven't searched recently). When discouraged workers re-enter the labor force during a recovery and begin searching again, the unemployment rate can actually <em>rise</em> even as the economy improves — a classic AP exam trap.</p>
+</div>
+
+<h3 class="section-title">The Spending Multiplier &amp; Tax Multiplier</h3>
+
+<div class="callout callout-mechanism">
+  <div class="callout-label">📐 Why Multipliers Exist — The Causal Chain</div>
+  <div class="chain">
+    <div class="chain-step"><div class="chain-num">1</div><div>Government spends $100 building a road → that $100 becomes income for construction workers and steel suppliers.</div></div>
+    <div class="chain-arrow">↓</div>
+    <div class="chain-step"><div class="chain-num">2</div><div>Recipients save a fraction (MPS) and spend the rest (MPC). If MPC = 0.8, they spend $80 at local businesses.</div></div>
+    <div class="chain-arrow">↓</div>
+    <div class="chain-step"><div class="chain-num">3</div><div>Those businesses' employees receive $80 as income; they spend $64 (80 × 0.8).</div></div>
+    <div class="chain-arrow">↓</div>
+    <div class="chain-step"><div class="chain-num">4</div><div>Each round the spending ripples through the economy, each time smaller by a factor of MPC. The total effect is the sum of an infinite geometric series.</div></div>
+  </div>
+</div>
+
+<div class="formula-block">
+MPC + MPS = <span class="eq">1</span>   <span class="cm">(every dollar of income is either spent or saved)</span>
+<br>
+<br>Spending Multiplier = <span class="hi">1 ÷ MPS</span> = <span class="hi">1 ÷ (1 − MPC)</span>
+<br>Tax Multiplier = <span class="hi">−MPC ÷ MPS</span>   <span class="cm">(negative — tax cut increases GDP; tax hike decreases it)</span>
+<br>
+<br>ΔGDP from ΔG = <span class="lo">ΔG × Spending Multiplier</span>
+<br>ΔGDP from ΔT = <span class="lo">ΔT × Tax Multiplier</span>   <span class="cm">(ΔT positive = tax hike → GDP falls)</span>
+<br>
+<br><span class="cm">// BALANCED BUDGET MULTIPLIER: Equal ΔG and ΔT → net multiplier = 1</span>
+<br><span class="cm">// Increase G by $100 AND increase T by $100 → GDP rises by $100</span>
+</div>
+
+<div class="callout callout-worked">
+  <div class="callout-label">🧮 Worked Problem — Multiplier Calculations</div>
+  <div class="worked-step"><div class="worked-n">Q</div><div class="worked-text">MPC = 0.75. GDP is $500B below full employment. (a) What is MPS? (b) Spending multiplier? (c) Tax multiplier? (d) How much should government increase spending to close the gap? (e) How much would a tax cut need to be to close the same gap?</div></div>
+  <div class="worked-step"><div class="worked-n">a</div><div class="worked-text">MPS = 1 − MPC = <span class="worked-math">1 − 0.75 = 0.25</span></div></div>
+  <div class="worked-step"><div class="worked-n">b</div><div class="worked-text">Spending multiplier = 1 ÷ MPS = <span class="worked-math">1 ÷ 0.25 = 4</span></div></div>
+  <div class="worked-step"><div class="worked-n">c</div><div class="worked-text">Tax multiplier = −MPC ÷ MPS = <span class="worked-math">−0.75 ÷ 0.25 = −3</span></div></div>
+  <div class="worked-step"><div class="worked-n">d</div><div class="worked-text">Need ΔGDP = +$500B. ΔG × 4 = $500B → <span class="worked-math">ΔG = $500B ÷ 4 = $125B</span> spending increase</div></div>
+  <div class="worked-step"><div class="worked-n">e</div><div class="worked-text">ΔT × (−3) = +$500B → ΔT = <span class="worked-math">−$500B ÷ 3 = −$166.7B</span> tax cut needed (larger than ΔG because the tax multiplier is smaller in absolute value)</div></div>
+  <div class="worked-step"><div class="worked-n">★</div><div class="worked-text"><strong>Key insight:</strong> A spending increase is always more powerful per dollar than an equivalent tax cut, because the first round of government spending goes directly into GDP, while part of a tax cut is saved rather than spent.</div></div>
+</div>
+
+<div class="pitfall-grid">
+  <div class="pitfall-card"><h4>Transfer payments ≠ G</h4><p>Social Security, unemployment benefits — not counted in GDP's G component and do not directly trigger the spending multiplier. They affect C only when recipients spend them.</p></div>
+  <div class="pitfall-card"><h4>Tax multiplier is smaller</h4><p>|Tax multiplier| = |Spending multiplier| − 1. Always. A $1 tax cut raises GDP by less than a $1 spending increase because of the initial round of saving.</p></div>
+  <div class="pitfall-card"><h4>Unemployment rate can rise during recovery</h4><p>Discouraged workers re-entering the labor force increases the denominator (labor force), which can push the unemployment rate up even as jobs are being created.</p></div>
+  <div class="pitfall-card"><h4>CPI overstates inflation</h4><p>CPI uses a fixed basket — it doesn't account for substitution (consumers switching to cheaper goods when prices rise) or quality improvements. The GDP deflator is broader and more accurate.</p></div>
+</div>
+</div><!-- end unit2 -->
+
+<!-- ════════════════════════════════════════════════════════════
+     UNIT 3
+════════════════════════════════════════════════════════════ -->
+<div class="unit-section" id="unit3">
+<div class="unit-header">
+  <div><div class="unit-num">Unit 3 · ~17–27% of exam</div><h2>National Income &amp; Price Determination</h2></div>
+  <div class="unit-pct">~17–27%</div>
+</div>
+
+<h3 class="section-title">The AD-AS Model — Core Framework</h3>
+<p>The AD-AS model is the central analytical tool of macroeconomics. It determines the economy's equilibrium <strong>real GDP</strong> (output) and <strong>price level</strong> simultaneously.</p>
+
+<h3 class="section-title">Aggregate Demand (AD)</h3>
+<p>AD is a curve showing the total quantity of real GDP demanded at each price level. It slopes downward for three reasons (none of which are the individual demand law):</p>
+
+<div class="callout callout-mechanism">
+  <div class="callout-label">📐 Why AD Slopes Downward — Three Distinct Effects</div>
+  <div class="chain">
+    <div class="chain-step"><div class="chain-num">1</div><div><strong>Wealth Effect (Pigou):</strong> Higher price level → fixed nominal wealth (savings, bonds) buys less in real terms → households feel poorer → reduce consumption spending (C↓).</div></div>
+    <div class="chain-step"><div class="chain-num">2</div><div><strong>Interest Rate Effect (Keynes):</strong> Higher price level → need more money for transactions → demand for money rises → nominal interest rates rise → investment (I↓) and interest-sensitive consumption falls.</div></div>
+    <div class="chain-step"><div class="chain-num">3</div><div><strong>Net Export Effect (Mundell-Fleming):</strong> Higher domestic price level → US goods more expensive relative to foreign goods → exports fall, imports rise → net exports decrease (Xn↓).</div></div>
+  </div>
+</div>
+
+<h3 class="section-title">AD Determinants — What Shifts the AD Curve</h3>
+<table class="cmp-table">
+  <thead><tr><th>Component</th><th>Shift Right (↑AD)</th><th>Shift Left (↓AD)</th></tr></thead>
+  <tbody>
+    <tr><td><strong>C (Consumption)</strong></td><td>Higher consumer confidence, wealth increases, lower income taxes, lower interest rates</td><td>Lower confidence, wealth decreases, higher taxes, higher rates</td></tr>
+    <tr><td><strong>I (Investment)</strong></td><td>Lower interest rates, optimistic business expectations, lower corporate taxes, improved technology</td><td>Higher rates, pessimistic expectations, higher taxes</td></tr>
+    <tr><td><strong>G (Government)</strong></td><td>Increased government spending</td><td>Decreased government spending (austerity)</td></tr>
+    <tr><td><strong>Xn (Net Exports)</strong></td><td>Weaker dollar (exports cheaper), stronger foreign income, domestic goods more competitive</td><td>Stronger dollar, weaker foreign income</td></tr>
+  </tbody>
+</table>
+
+<h3 class="section-title">Short-Run Aggregate Supply (SRAS)</h3>
+<p>SRAS is the total quantity of real output that producers supply at each price level in the short run, where <strong>input prices (especially wages) are sticky</strong> — they don't adjust immediately. SRAS slopes upward because higher prices make production more profitable when input costs haven't yet risen.</p>
+
+<h3 class="section-title">SRAS Determinants</h3>
+<table class="cmp-table">
+  <thead><tr><th>Factor</th><th>SRAS Shifts Right (increases)</th><th>SRAS Shifts Left (decreases)</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Input/resource costs</strong></td><td>Lower wages, cheaper raw materials, lower energy prices</td><td>Higher wages, oil price shock, costly materials</td></tr>
+    <tr><td><strong>Productivity</strong></td><td>Better technology, more efficient production methods</td><td>Technology deterioration, efficiency losses</td></tr>
+    <tr><td><strong>Government actions</strong></td><td>Lower business taxes, reduced regulations, subsidies</td><td>Higher taxes, more regulations, removal of subsidies</td></tr>
+    <tr><td><strong>Producer expectations</strong></td><td>Expectation of lower future input costs</td><td>Expectation of higher future input costs</td></tr>
+  </tbody>
+</table>
+
+<h3 class="section-title">Long-Run Aggregate Supply (LRAS)</h3>
+<p>LRAS is a <strong>vertical line</strong> at the full-employment (potential) GDP level. In the long run, wages and all prices are fully flexible — producers adjust, eliminating any gap between actual and potential output. LRAS is determined by the economy's productive capacity: resource quantity and technology. It is <em>not</em> affected by the price level.</p>
+
+<div class="callout callout-mechanism">
+  <div class="callout-label">📐 Why LRAS is Vertical — Classical Self-Correction</div>
+  <div class="chain">
+    <div class="chain-step"><div class="chain-num">1</div><div>Economy falls into recession (output below LRAS). Unemployment rises above the NRU.</div></div>
+    <div class="chain-arrow">↓</div>
+    <div class="chain-step"><div class="chain-num">2</div><div>Excess labor supply → workers accept lower wages. Excess supply of inputs → input prices fall.</div></div>
+    <div class="chain-arrow">↓</div>
+    <div class="chain-step"><div class="chain-num">3</div><div>Lower input costs → SRAS shifts right (producers can supply more at each price level).</div></div>
+    <div class="chain-arrow">↓</div>
+    <div class="chain-step"><div class="chain-num">4</div><div>Economy returns to full-employment output at a lower price level — no permanent unemployment in the long run.</div></div>
+  </div>
+  <p style="margin:.5rem 0 0;font-size:13px;color:var(--ink-3)">This is the Classical/New Classical view. Keynesians challenge that this process is too slow ("In the long run we are all dead" — Keynes), justifying activist fiscal and monetary policy to speed recovery.</p>
+</div>
+
+<div class="graph-wrap">
+<svg width="100%" viewBox="0 0 620 330" role="img">
+  <title>AD-AS model with recessionary and inflationary gaps</title>
+  <desc>Two side-by-side AD-AS graphs showing recessionary gap on left and inflationary gap on right</desc>
+  <defs><marker id="a2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+
+  <!-- LEFT PANEL — Recessionary Gap -->
+  <text x="150" y="18" text-anchor="middle" font-family="'Inter',sans-serif" font-size="12" font-weight="600" fill="#1a5276">Recessionary Gap</text>
+
+  <line x1="28" y1="28" x2="28" y2="290" stroke="#0f0e0c" stroke-width="1.2" marker-end="url(#a2)"/>
+  <line x1="28" y1="290" x2="295" y2="290" stroke="#0f0e0c" stroke-width="1.2" marker-end="url(#a2)"/>
+  <text x="14" y="160" text-anchor="middle" font-family="'Inter',sans-serif" font-size="11" fill="#3d3b35" transform="rotate(-90,14,160)">Price Level</text>
+  <text x="162" y="308" text-anchor="middle" font-family="'Inter',sans-serif" font-size="11" fill="#3d3b35">Real GDP</text>
+
+  <!-- LRAS vertical left -->
+  <line x1="175" y1="35" x2="175" y2="285" stroke="#1e8449" stroke-width="2" stroke-dasharray="6 3"/>
+  <text x="178" y="47" font-family="'DM Mono',monospace" font-size="10" fill="#1e8449">LRAS</text>
+  <text x="178" y="59" font-family="'DM Mono',monospace" font-size="10" fill="#1e8449">(Yf)</text>
+
+  <!-- SRAS left -->
+  <path d="M 30 285 C 80 250, 200 130, 280 50" stroke="#e67e22" stroke-width="1.8" fill="none"/>
+  <text x="265" y="45" font-family="'DM Mono',monospace" font-size="10" fill="#e67e22">SRAS</text>
+
+  <!-- AD left — intersects SRAS left of LRAS -->
+  <path d="M 50 70 C 100 140, 190 230, 280 275" stroke="#c0392b" stroke-width="1.8" fill="none"/>
+  <text x="266" y="290" font-family="'DM Mono',monospace" font-size="10" fill="#c0392b">AD</text>
+
+  <!-- Equilibrium point left of LRAS -->
+  <circle cx="138" cy="175" r="4" fill="#1a5276"/>
+  <line x1="138" y1="175" x2="138" y2="290" stroke="#1a5276" stroke-dasharray="3 2" stroke-width="1"/>
+  <line x1="28" y1="175" x2="138" y2="175" stroke="#1a5276" stroke-dasharray="3 2" stroke-width="1"/>
+  <text x="130" y="304" font-family="'Inter',sans-serif" font-size="10" fill="#1a5276" text-anchor="middle">Ye</text>
+
+  <!-- Yf marker -->
+  <text x="175" y="302" font-family="'Inter',sans-serif" font-size="10" fill="#1e8449" text-anchor="middle">Yf</text>
+
+  <!-- Recessionary gap arrow -->
+  <line x1="138" y1="280" x2="170" y2="280" stroke="#c0392b" stroke-width="1.5" marker-end="url(#a2)"/>
+  <text x="152" y="275" font-family="'Inter',sans-serif" font-size="9" fill="#c0392b" text-anchor="middle">gap</text>
+
+  <!-- RIGHT PANEL — Inflationary Gap -->
+  <text x="465" y="18" text-anchor="middle" font-family="'Inter',sans-serif" font-size="12" font-weight="600" fill="#c0392b">Inflationary Gap</text>
+
+  <line x1="335" y1="28" x2="335" y2="290" stroke="#0f0e0c" stroke-width="1.2" marker-end="url(#a2)"/>
+  <line x1="335" y1="290" x2="610" y2="290" stroke="#0f0e0c" stroke-width="1.2" marker-end="url(#a2)"/>
+  <text x="468" y="308" text-anchor="middle" font-family="'Inter',sans-serif" font-size="11" fill="#3d3b35">Real GDP</text>
+
+  <!-- LRAS vertical right -->
+  <line x1="470" y1="35" x2="470" y2="285" stroke="#1e8449" stroke-width="2" stroke-dasharray="6 3"/>
+  <text x="473" y="47" font-family="'DM Mono',monospace" font-size="10" fill="#1e8449">LRAS</text>
+
+  <!-- SRAS right -->
+  <path d="M 337 285 C 390 250, 510 130, 590 50" stroke="#e67e22" stroke-width="1.8" fill="none"/>
+  <text x="575" y="45" font-family="'DM Mono',monospace" font-size="10" fill="#e67e22">SRAS</text>
+
+  <!-- AD right — intersects SRAS right of LRAS (inflationary) -->
+  <path d="M 355 50 C 410 120, 510 225, 590 275" stroke="#c0392b" stroke-width="1.8" fill="none"/>
+  <text x="576" y="288" font-family="'DM Mono',monospace" font-size="10" fill="#c0392b">AD</text>
+
+  <!-- Equilibrium point right of LRAS -->
+  <circle cx="511" cy="155" r="4" fill="#c0392b"/>
+  <line x1="511" y1="155" x2="511" y2="290" stroke="#c0392b" stroke-dasharray="3 2" stroke-width="1"/>
+  <line x1="335" y1="155" x2="511" y2="155" stroke="#c0392b" stroke-dasharray="3 2" stroke-width="1"/>
+  <text x="511" y="304" font-family="'Inter',sans-serif" font-size="10" fill="#c0392b" text-anchor="middle">Ye</text>
+  <text x="470" y="302" font-family="'Inter',sans-serif" font-size="10" fill="#1e8449" text-anchor="middle">Yf</text>
+
+  <!-- Inflationary gap arrow -->
+  <line x1="511" y1="280" x2="475" y2="280" stroke="#c0392b" stroke-width="1.5" marker-end="url(#a2)"/>
+  <text x="492" y="275" font-family="'Inter',sans-serif" font-size="9" fill="#c0392b" text-anchor="middle">gap</text>
+</svg>
+<div class="graph-caption">Fig 3.1 — Left: Recessionary gap — equilibrium output (Ye) is below full employment (Yf), unemployment above NRU. Right: Inflationary gap — Ye exceeds Yf, upward pressure on wages and prices.</div>
+</div>
+
+<h3 class="section-title">AD-AS Equilibrium — Policy Implications</h3>
+<table class="cmp-table">
+  <thead><tr><th>Shift</th><th>→ Price Level</th><th>→ Real GDP</th><th>→ Unemployment</th><th>Gap type</th></tr></thead>
+  <tbody>
+    <tr><td>AD shifts right</td><td>↑</td><td>↑</td><td>↓</td><td>Inflationary if past Yf</td></tr>
+    <tr><td>AD shifts left</td><td>↓</td><td>↓</td><td>↑</td><td>Recessionary if below Yf</td></tr>
+    <tr><td>SRAS shifts right</td><td>↓</td><td>↑</td><td>↓</td><td>Moves toward Yf</td></tr>
+    <tr><td>SRAS shifts left</td><td>↑</td><td>↓</td><td>↑</td><td>Stagflation — worst scenario</td></tr>
+  </tbody>
+</table>
+
+<h3 class="section-title">The Phillips Curve</h3>
+<p>The Phillips curve shows the inverse short-run trade-off between inflation and unemployment. It is derived directly from the AD-AS model: when AD shifts right, both inflation rises and unemployment falls; when AD shifts left, inflation falls and unemployment rises.</p>
+
+<div class="callout callout-mechanism">
+  <div class="callout-label">📐 AD-AS ↔ Phillips Curve — The Critical Linkage</div>
+  <p style="margin:0"><strong>A shift in AD moves you along the SRPC.</strong> More AD → higher inflation, lower unemployment → move up-left along SRPC. Less AD → lower inflation, higher unemployment → move down-right along SRPC.</p>
+  <p style="margin:.5rem 0 0"><strong>A shift in SRAS shifts the entire SRPC.</strong> A negative supply shock (SRAS left) causes stagflation — both inflation and unemployment rise simultaneously. On the Phillips curve, this looks like the curve itself shifting up and to the right (both inflation and unemployment are now worse at every point). An oil price spike in 1973-74 is the textbook example.</p>
+  <p style="margin:.5rem 0 0"><strong>The LRPC is vertical at the NRU</strong> — just as LRAS is vertical at Yf. In the long run, attempts to hold unemployment below the NRU simply accelerate inflation without permanently reducing unemployment.</p>
+</div>
+
+<div class="graph-wrap">
+<svg width="100%" viewBox="0 0 580 280" role="img">
+  <title>Short-run and long-run Phillips curves</title>
+  <desc>SRPC shifting right due to supply shock, and vertical LRPC at NRU</desc>
+  <defs><marker id="a3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+
+  <line x1="50" y1="20" x2="50" y2="255" stroke="#0f0e0c" stroke-width="1.3" marker-end="url(#a3)"/>
+  <line x1="50" y1="255" x2="540" y2="255" stroke="#0f0e0c" stroke-width="1.3" marker-end="url(#a3)"/>
+  <text x="295" y="275" text-anchor="middle" font-family="'Inter',sans-serif" font-size="12" fill="#3d3b35">Unemployment Rate →</text>
+  <text x="16" y="137" text-anchor="middle" font-family="'Inter',sans-serif" font-size="12" fill="#3d3b35" transform="rotate(-90,16,137)">Inflation Rate →</text>
+
+  <!-- LRPC vertical at NRU -->
+  <line x1="230" y1="28" x2="230" y2="250" stroke="#1e8449" stroke-width="2" stroke-dasharray="7 4"/>
+  <text x="234" y="42" font-family="'DM Mono',monospace" font-size="10" fill="#1e8449">LRPC</text>
+  <text x="215" y="262" text-anchor="middle" font-family="'Inter',sans-serif" font-size="10" fill="#1e8449">NRU</text>
+
+  <!-- SRPC1 (original) -->
+  <path d="M 75 55 C 130 95, 310 200, 480 240" stroke="#1a5276" stroke-width="2" fill="none"/>
+  <text x="490" y="242" font-family="'DM Mono',monospace" font-size="10" fill="#1a5276">SRPC₁</text>
+
+  <!-- SRPC2 (shifted right — supply shock) -->
+  <path d="M 115 50 C 180 95, 370 195, 520 235" stroke="#c0392b" stroke-width="2" fill="none" stroke-dasharray="5 3"/>
+  <text x="524" y="237" font-family="'DM Mono',monospace" font-size="10" fill="#c0392b">SRPC₂</text>
+  <text x="524" y="225" font-family="'DM Mono',monospace" font-size="9" fill="#c0392b">(supply shock)</text>
+
+  <!-- Point A on SRPC1 -->
+  <circle cx="176" cy="118" r="5" fill="#1a5276"/>
+  <text x="155" y="112" font-family="'Inter',sans-serif" font-size="11" font-weight="600" fill="#1a5276">A</text>
+  <text x="155" y="126" font-family="'Inter',sans-serif" font-size="9" fill="#6b6860">inflationary</text>
+  <text x="155" y="136" font-family="'Inter',sans-serif" font-size="9" fill="#6b6860">gap</text>
+
+  <!-- Point B on SRPC1 — at NRU -->
+  <circle cx="230" cy="150" r="5" fill="#1e8449"/>
+  <text x="238" y="148" font-family="'Inter',sans-serif" font-size="11" font-weight="600" fill="#1e8449">B</text>
+  <text x="238" y="160" font-family="'Inter',sans-serif" font-size="9" fill="#6b6860">full employment</text>
+
+  <!-- Point C on SRPC1 — recessionary -->
+  <circle cx="315" cy="195" r="5" fill="#e67e22"/>
+  <text x="323" y="193" font-family="'Inter',sans-serif" font-size="11" font-weight="600" fill="#e67e22">C</text>
+  <text x="323" y="203" font-family="'Inter',sans-serif" font-size="9" fill="#6b6860">recessionary gap</text>
+
+  <!-- Supply shock arrow -->
+  <line x1="340" y1="165" x2="385" y2="150" stroke="#c0392b" stroke-width="1.2" marker-end="url(#a3)"/>
+  <text x="356" y="142" font-family="'Inter',sans-serif" font-size="10" fill="#c0392b">negative supply shock</text>
+  <text x="356" y="153" font-family="'Inter',sans-serif" font-size="10" fill="#c0392b">shifts SRPC rightward</text>
+</svg>
+<div class="graph-caption">Fig 3.2 — SRPC₁: normal short-run trade-off. Point B = full employment. Moving A→B→C along SRPC₁ = AD shifting. SRPC₂: a negative supply shock shifts the entire curve up-right — both inflation and unemployment worsen (stagflation).</div>
+</div>
+
+<div class="pitfall-grid">
+  <div class="pitfall-card"><h4>SRAS vs LRAS shifters</h4><p>SRAS: input costs, productivity, taxes/subsidies, expectations. LRAS: only resource quantity and technology — the same things that shift the PPC.</p></div>
+  <div class="pitfall-card"><h4>Moving along vs. shifting AD</h4><p>A change in the price level causes movement along AD (not a shift). Only changes in C, I, G, or Xn determinants shift AD.</p></div>
+  <div class="pitfall-card"><h4>SRPC shift ≠ AD movement</h4><p>AD changes move you along the SRPC. Supply shocks (changes in SRAS) shift the SRPC itself. This is the most-tested Phillips curve nuance.</p></div>
+  <div class="pitfall-card"><h4>Stagflation defies simple policy</h4><p>With SRAS-left stagflation, no single policy fixes both problems simultaneously. Fighting inflation (contract demand) worsens unemployment; fighting unemployment (expand demand) worsens inflation.</p></div>
+</div>
+</div><!-- end unit3 -->
+
+<!-- ════════════════════════════════════════════════════════════
+     UNIT 4
+════════════════════════════════════════════════════════════ -->
+<div class="unit-section" id="unit4">
+<div class="unit-header">
+  <div><div class="unit-num">Unit 4 · ~18–23% of exam</div><h2>Financial Sector</h2></div>
+  <div class="unit-pct">~18–23%</div>
+</div>
+
+<h3 class="section-title">Money — Definition, Functions, Measures</h3>
+<table class="cmp-table">
+  <thead><tr><th>Function</th><th>Definition</th><th>Example</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Medium of exchange</strong></td><td>Accepted in transactions, eliminates need for barter</td><td>Using $20 to buy pizza</td></tr>
+    <tr><td><strong>Unit of account</strong></td><td>Standard measure of value for pricing goods</td><td>All prices denominated in dollars</td></tr>
+    <tr><td><strong>Store of value</strong></td><td>Holds purchasing power over time (imperfectly in inflation)</td><td>Saving cash for future purchases</td></tr>
+  </tbody>
+</table>
+
+<div class="formula-block">
+M0 / Monetary Base = <span class="hi">Currency in circulation + Bank reserves</span>
+<br>M1 = <span class="hi">Currency + Checkable deposits + Savings deposits</span>
+<br>M2 = <span class="hi">M1 + Time deposits (CDs) + Money market mutual funds</span>
+<br>
+<br><span class="cm">// M1 is most liquid. M2 is broader. AP exam uses M1 most frequently.</span>
+</div>
+
+<h3 class="section-title">The Money Multiplier &amp; Bank Balance Sheets</h3>
+
+<div class="callout callout-mechanism">
+  <div class="callout-label">📐 How Banks Create Money — Step-by-Step Mechanism</div>
+  <div class="chain">
+    <div class="chain-step"><div class="chain-num">1</div><div>Customer deposits $1,000 cash. Bank records: Assets: Reserves +$1,000 | Liabilities: Demand Deposits +$1,000.</div></div>
+    <div class="chain-arrow">↓</div>
+    <div class="chain-step"><div class="chain-num">2</div><div>With 10% reserve requirement, bank must hold $100 (required reserves). The remaining $900 are excess reserves — available to lend.</div></div>
+    <div class="chain-arrow">↓</div>
+    <div class="chain-step"><div class="chain-num">3</div><div>Bank loans $900 to a borrower. Assets: Loans +$900 (excess reserves converted). The $900 is spent and deposited at another bank.</div></div>
+    <div class="chain-arrow">↓</div>
+    <div class="chain-step"><div class="chain-num">4</div><div>That bank holds $90 (10% of $900), loans out $810. This chain repeats, with each round smaller by the reserve ratio factor.</div></div>
+    <div class="chain-arrow">↓</div>
+    <div class="chain-step"><div class="chain-num">5</div><div>Total new deposits created: geometric series sums to $1,000 × (1/0.10) = $10,000 in total deposits across the banking system.</div></div>
+  </div>
+</div>
+
+<div class="formula-block">
+Money Multiplier = <span class="hi">1 ÷ Reserve Ratio</span>
+<br>
+<br>Potential expansion of money supply:
+<br><span class="cm">  From cash deposit: Excess Reserves × Money Multiplier</span>
+<br><span class="cm">  ($1,000 deposit, 10% RR) → $900 × 10 = $9,000 new money created</span>
+<br>
+<br><span class="cm">  From Fed open market purchase: Full amount × Money Multiplier</span>
+<br><span class="cm">  (Fed buys $1,000 bond) → $1,000 × 10 = $10,000 new money created</span>
+<br>
+<br><span class="cm">// Critical distinction: a cash deposit = no new M1 initially (cash→deposit)</span>
+<br><span class="cm">// A Fed bond purchase = new reserves injected into system from outside</span>
+</div>
+
+<div class="callout callout-pitfall">
+  <div class="callout-label">⚠ Pitfall — Cash Deposit vs. Fed Bond Purchase: Different Initial Impact</div>
+  <p style="margin:0">When someone deposits $1,000 cash: M1 is <em>unchanged</em> immediately (cash decreases by $1,000, checkable deposits increase by $1,000 — net zero). Only the potential $9,000 in subsequent loans represents new M1 creation. When the Fed buys a $1,000 bond: new reserves are <em>injected from outside the banking system</em> — M0 (monetary base) increases by $1,000 immediately, and M1 can expand by the full $10,000 (1,000 × multiplier). This distinction appears frequently in AP exam FRQs.</p>
+</div>
+
+<div class="callout callout-worked">
+  <div class="callout-label">🧮 Worked Problem — Money Multiplier &amp; Balance Sheet</div>
+  <div class="worked-step"><div class="worked-n">Q</div><div class="worked-text">First National Bank has $500,000 in demand deposits, a 20% reserve requirement, and currently holds exactly required reserves. (a) What are required and excess reserves? (b) What is the maximum it can lend? (c) If it lends the maximum, what is the potential expansion of M1 across the entire banking system?</div></div>
+  <div class="worked-step"><div class="worked-n">a</div><div class="worked-text">Required reserves = $500,000 × 0.20 = <span class="worked-math">$100,000</span>. Excess reserves = Total − Required = <span class="worked-math">$100,000 − $100,000 = $0</span>. The bank is fully loaned up — it cannot lend any more.</div></div>
+  <div class="worked-step"><div class="worked-n">b</div><div class="worked-text">Maximum additional lending = excess reserves = <span class="worked-math">$0</span>. This bank cannot extend new loans without receiving new deposits or selling assets.</div></div>
+  <div class="worked-step"><div class="worked-n">c</div><div class="worked-text">If a new $100,000 deposit arrives: excess reserves = <span class="worked-math">$100,000 × (1 − 0.20) = $80,000</span>. System-wide expansion = $80,000 × (1/0.20) = <span class="worked-math">$400,000</span> in new deposits.</div></div>
+</div>
+
+<h3 class="section-title">The Money Market</h3>
+<p>The money market graph shows the nominal interest rate on the vertical axis and the quantity of money on the horizontal axis. The <strong>money supply (Ms) is vertical</strong> — determined entirely by the Fed, not by the interest rate. The <strong>money demand (Md) slopes downward</strong> — at higher interest rates, holding money is more expensive (you forgo higher bond yields), so people hold less.</p>
+
+<div class="callout callout-mechanism">
+  <div class="callout-label">📐 How the Fed Changes Interest Rates via the Money Market</div>
+  <div class="chain">
+    <div class="chain-step"><div class="chain-num">1</div><div>Fed conducts open market purchase (buys bonds from commercial banks) → bank reserves increase → banks have more excess reserves to lend → Ms shifts right.</div></div>
+    <div class="chain-arrow">↓</div>
+    <div class="chain-step"><div class="chain-num">2</div><div>Ms right → excess supply of money at old interest rate → people use excess money to buy bonds → bond prices rise → nominal interest rate falls (bond price and yield move inversely).</div></div>
+    <div class="chain-arrow">↓</div>
+    <div class="chain-step"><div class="chain-num">3</div><div>Lower nominal interest rate → borrowing cheaper → business investment (I) increases → AD shifts right → RGDP rises, price level rises, unemployment falls.</div></div>
+  </div>
+</div>
+
+<div class="graph-wrap">
+<svg width="100%" viewBox="0 0 580 260" role="img">
+  <title>Money market graph showing Ms shift and interest rate change</title>
+  <desc>Money market with vertical Ms shifting right, Md downward sloping, equilibrium interest rate falling</desc>
+  <defs><marker id="a4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+
+  <line x1="50" y1="20" x2="50" y2="230" stroke="#0f0e0c" stroke-width="1.3" marker-end="url(#a4)"/>
+  <line x1="50" y1="230" x2="540" y2="230" stroke="#0f0e0c" stroke-width="1.3" marker-end="url(#a4)"/>
+  <text x="295" y="250" text-anchor="middle" font-family="'Inter',sans-serif" font-size="12" fill="#3d3b35">Quantity of Money</text>
+  <text x="15" y="125" text-anchor="middle" font-family="'Inter',sans-serif" font-size="12" fill="#3d3b35" transform="rotate(-90,15,125)">Nominal Interest Rate</text>
+
+  <!-- Ms1 vertical -->
+  <line x1="200" y1="28" x2="200" y2="225" stroke="#1a5276" stroke-width="2.2"/>
+  <text x="185" y="22" font-family="'DM Mono',monospace" font-size="10" fill="#1a5276">Ms₁</text>
+
+  <!-- Ms2 vertical (shifted right) -->
+  <line x1="310" y1="28" x2="310" y2="225" stroke="#1a5276" stroke-width="2.2" stroke-dasharray="6 3"/>
+  <text x="295" y="22" font-family="'DM Mono',monospace" font-size="10" fill="#1a5276">Ms₂</text>
+
+  <!-- Shift arrow -->
+  <line x1="220" y1="60" x2="290" y2="60" stroke="#1a5276" stroke-width="1.4" marker-end="url(#a4)"/>
+  <text x="255" y="54" font-family="'Inter',sans-serif" font-size="10" fill="#1a5276" text-anchor="middle">Fed buys bonds</text>
+
+  <!-- Md downward sloping -->
+  <path d="M 70 55 C 200 130, 400 195, 520 225" stroke="#c0392b" stroke-width="2" fill="none"/>
+  <text x="506" y="223" font-family="'DM Mono',monospace" font-size="10" fill="#c0392b">Md</text>
+
+  <!-- Equilibrium 1 -->
+  <circle cx="200" cy="143" r="4" fill="#1a5276"/>
+  <line x1="50" y1="143" x2="200" y2="143" stroke="#1a5276" stroke-dasharray="3 2" stroke-width="1"/>
+  <text x="45" y="146" font-family="'DM Mono',monospace" font-size="10" fill="#1a5276" text-anchor="end">i₁</text>
+
+  <!-- Equilibrium 2 -->
+  <circle cx="310" cy="175" r="4" fill="#1a5276" fill-opacity="0.6"/>
+  <line x1="50" y1="175" x2="310" y2="175" stroke="#1a5276" stroke-dasharray="3 2" stroke-width="1"/>
+  <text x="45" y="178" font-family="'DM Mono',monospace" font-size="10" fill="#1a5276" text-anchor="end">i₂</text>
+
+  <!-- Annotation -->
+  <text x="380" y="100" font-family="'Inter',sans-serif" font-size="11" fill="#1a5276">Ms↑ → excess money</text>
+  <text x="380" y="114" font-family="'Inter',sans-serif" font-size="11" fill="#1a5276">→ buy bonds → i↓</text>
+  <text x="380" y="128" font-family="'Inter',sans-serif" font-size="11" fill="#1a5276">→ I↑ → AD↑</text>
+</svg>
+<div class="graph-caption">Fig 4.1 — Fed buys bonds → Ms shifts right → interest rate falls from i₁ to i₂ → investment increases → AD shifts right. All three graphs (money market, loanable funds, AD-AS) must be updated in sequence on FRQs.</div>
+</div>
+
+<h3 class="section-title">The Loanable Funds Market</h3>
+<p>The loanable funds market (LFM) is a model of the real interest rate determined by the supply and demand for loans. It is distinct from the money market: the money market determines the <em>nominal</em> interest rate; the LFM determines the <em>real</em> interest rate. The supply of loanable funds (Sm) is upward-sloping — higher rates incentivize more saving. The demand for loanable funds (Dm) is downward-sloping — higher rates make borrowing for investment more costly.</p>
+
+<div class="callout callout-pitfall">
+  <div class="callout-label">⚠ Pitfall — Money Market vs. Loanable Funds Market</div>
+  <p style="margin:0"><strong>Money Market:</strong> Vertical Ms (Fed-controlled), downward Md, equilibrium = nominal interest rate. Shifted by Fed monetary policy. <strong>Loanable Funds:</strong> Upward Sm, downward Dm, equilibrium = real interest rate. Shifted by fiscal policy changes, private saving behavior, and foreign capital flows. The AP exam frequently requires you to draw both in sequence for a single policy change. A government budget deficit increases the demand for loanable funds (Dm shifts right) → real interest rate rises → investment falls. This is the "crowding-out effect."</p>
+</div>
+
+<div class="callout callout-mechanism">
+  <div class="callout-label">📐 Crowding-Out Effect — Full Causal Chain</div>
+  <div class="chain">
+    <div class="chain-step"><div class="chain-num">1</div><div>Government runs a budget deficit → must borrow → issues Treasury bonds → demand for loanable funds (Dm) shifts right.</div></div>
+    <div class="chain-arrow">↓</div>
+    <div class="chain-step"><div class="chain-num">2</div><div>Higher Dm → real interest rate rises in the loanable funds market.</div></div>
+    <div class="chain-arrow">↓</div>
+    <div class="chain-step"><div class="chain-num">3</div><div>Higher real interest rate → private investment becomes more expensive → business investment (I) falls.</div></div>
+    <div class="chain-arrow">↓</div>
+    <div class="chain-step"><div class="chain-num">4</div><div>The fall in I offsets some of the increase in G → the net increase in AD is smaller than the raw fiscal multiplier predicts.</div></div>
+    <div class="chain-arrow">↓</div>
+    <div class="chain-step"><div class="chain-num">5</div><div>Additionally, higher US interest rates attract foreign capital → demand for US dollars rises → dollar appreciates → exports fall, imports rise → Xn decreases → AD is offset further.</div></div>
+  </div>
+</div>
+
+<h3 class="section-title">Monetary Policy Tools — Limited vs. Ample Reserves</h3>
+
+<div class="callout callout-pitfall">
+  <div class="callout-label">⚠ Critical Edge Case — Limited Reserves vs. Ample Reserves Regime</div>
+  <p style="margin:0">Post-2008, the Fed moved to an <strong>ample reserves regime</strong>. This is a tested distinction on recent AP exams.</p>
+  <p style="margin:.5rem 0 0"><strong>Limited reserves (traditional, pre-2008):</strong> The Fed controls the federal funds rate by buying/selling bonds in open market operations. The Fed funds rate is determined by supply and demand for reserves. Reserve requirements and discount rate are active tools.</p>
+  <p style="margin:.5rem 0 0"><strong>Ample reserves (current, post-2008):</strong> Banks hold massive excess reserves. Open market operations don't meaningfully change reserve scarcity. Instead, the Fed uses <em>administered rates</em>: the interest rate on reserves (IOR/IORB) sets a floor, and the overnight reverse repo rate sets a lower bound, creating a corridor that anchors the federal funds rate directly. The Fed also still adjusts the discount rate as a ceiling.</p>
+</div>
+
+<div class="two-col">
+  <div class="col-card col-expand">
+    <h4>Easy / Expansionary Monetary Policy</h4>
+    <ul>
+      <li>Limited reserves: Buy bonds (OMO)</li>
+      <li>Decrease reserve requirement</li>
+      <li>Decrease discount rate</li>
+      <li>Ample reserves: Decrease IOR/policy rate</li>
+      <li>→ Lower nominal interest rates</li>
+      <li>→ Investment (I) increases</li>
+      <li>→ Dollar depreciates</li>
+      <li>→ Exports ↑, Imports ↓, Xn ↑</li>
+      <li>→ AD shifts right</li>
+      <li>→ RGDP ↑, Price Level ↑, Unemployment ↓</li>
+    </ul>
+  </div>
+  <div class="col-card col-contract">
+    <h4>Tight / Contractionary Monetary Policy</h4>
+    <ul>
+      <li>Limited reserves: Sell bonds (OMO)</li>
+      <li>Increase reserve requirement</li>
+      <li>Increase discount rate</li>
+      <li>Ample reserves: Increase IOR/policy rate</li>
+      <li>→ Higher nominal interest rates</li>
+      <li>→ Investment (I) decreases</li>
+      <li>→ Dollar appreciates</li>
+      <li>→ Exports ↓, Imports ↑, Xn ↓</li>
+      <li>→ AD shifts left</li>
+      <li>→ RGDP ↓, Price Level ↓, Unemployment ↑</li>
+    </ul>
+  </div>
+</div>
+
+<div class="pitfall-grid">
+  <div class="pitfall-card"><h4>Bond price ↔ interest rate (inverse)</h4><p>When the Fed buys bonds, bond prices rise → yields (interest rates) fall. Always. Bond price and interest rate move in opposite directions — every time.</p></div>
+  <div class="pitfall-card"><h4>Money multiplier assumptions</h4><p>The multiplier assumes all excess reserves are loaned out, all loans are spent, and all spending is redeposited. In practice, banks hold excess reserves and households hold cash — the actual multiplier is smaller.</p></div>
+  <div class="pitfall-card"><h4>Fed can't force lending</h4><p>Even if the Fed creates reserves, banks may hold them (excess reserves) rather than lend. The Fed can lower rates but can't force people to borrow — monetary policy "pushes on a string" in a liquidity trap.</p></div>
+  <div class="pitfall-card"><h4>OMO vs. discount rate</h4><p>Open market operations directly control bank reserves and are the Fed's primary active tool. The discount rate (banks borrowing from the Fed) sets a ceiling but banks rarely borrow — stigma of borrowing from the Fed signals weakness.</p></div>
+</div>
+</div><!-- end unit4 -->
+
+<!-- ════════════════════════════════════════════════════════════
+     UNIT 5
+════════════════════════════════════════════════════════════ -->
+<div class="unit-section" id="unit5">
+<div class="unit-header">
+  <div><div class="unit-num">Unit 5 · ~20–30% of exam</div><h2>Long-Run Consequences of Stabilization Policies</h2></div>
+  <div class="unit-pct">~20–30%</div>
+</div>
+
+<h3 class="section-title">Fiscal Policy — Full Analysis</h3>
+
+<div class="two-col">
+  <div class="col-card col-expand">
+    <h4>Expansionary Fiscal Policy (Recessionary Gap)</h4>
+    <ul>
+      <li>Increase government spending (G↑)</li>
+      <li>Decrease taxes (T↓) — increases C</li>
+      <li>Increase transfer payments</li>
+      <li>→ AD shifts right</li>
+      <li>→ RGDP↑, Price level↑, Unemployment↓</li>
+      <li>→ Dm in LFM shifts right → real rate↑</li>
+      <li>→ Investment partially crowded out</li>
+      <li>→ Dollar appreciates → Xn↓ (offsets AD)</li>
+    </ul>
+  </div>
+  <div class="col-card col-contract">
+    <h4>Contractionary Fiscal Policy (Inflationary Gap)</h4>
+    <ul>
+      <li>Decrease government spending (G↓)</li>
+      <li>Increase taxes (T↑) — decreases C</li>
+      <li>Decrease transfer payments</li>
+      <li>→ AD shifts left</li>
+      <li>→ RGDP↓, Price level↓, Unemployment↑</li>
+      <li>→ Dm in LFM shifts left → real rate↓</li>
+      <li>→ Investment increases (offsets AD drop)</li>
+      <li>→ Dollar depreciates → Xn↑ (partially offsets)</li>
+    </ul>
+  </div>
+</div>
+
+<h3 class="section-title">Problems with Fiscal Policy</h3>
+<table class="cmp-table">
+  <thead><tr><th>Problem</th><th>Mechanism</th><th>Impact</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Recognition lag</strong></td><td>Takes time to identify a recession is occurring (economic data is delayed)</td><td>Policy may be applied too late</td></tr>
+    <tr><td><strong>Administrative lag</strong></td><td>Congress must debate, pass, and implement legislation</td><td>Months to years for policy to be enacted</td></tr>
+    <tr><td><strong>Operational lag</strong></td><td>Even after enacted, takes time for spending to reach economy</td><td>Effects may come during a different economic phase</td></tr>
+    <tr><td><strong>Crowding-out effect</strong></td><td>Government borrowing raises real interest rates, reducing private investment</td><td>G↑ is offset by I↓ and Xn↓ — multiplier effect is dampened</td></tr>
+    <tr><td><strong>Political pressures</strong></td><td>Politicians prefer tax cuts and spending increases; contractionary policy is politically unpopular</td><td>Fiscal policy has structural inflationary bias</td></tr>
+    <tr><td><strong>National debt</strong></td><td>Deficit spending accumulates as national debt, increasing future interest payments</td><td>Long-term fiscal sustainability concerns</td></tr>
+  </tbody>
+</table>
+
+<h3 class="section-title">Automatic Stabilizers</h3>
+<p>Automatic stabilizers are fiscal mechanisms that automatically expand during recessions and contract during expansions without new legislation, reducing the amplitude of the business cycle. Progressive income taxes (collect less in recessions automatically), unemployment insurance (pays out more in recessions), and welfare programs are the key examples. They reduce the need for discretionary fiscal policy but cannot fully offset major shocks.</p>
+
+<h3 class="section-title">Short-Run vs. Long-Run Policy Effects</h3>
+
+<div class="callout callout-mechanism">
+  <div class="callout-label">📐 What Happens After AD Increases — Short Run to Long Run</div>
+  <div class="chain">
+    <div class="chain-step"><div class="chain-num">1</div><div><strong>Short run:</strong> Expansionary policy shifts AD right. If economy was in equilibrium at Yf, output rises above Yf (inflationary gap). RGDP rises, unemployment falls below NRU, price level rises.</div></div>
+    <div class="chain-arrow">↓</div>
+    <div class="chain-step"><div class="chain-num">2</div><div><strong>Medium run:</strong> Tight labor market → workers negotiate higher wages. Higher wages → input costs for firms rise → SRAS shifts left.</div></div>
+    <div class="chain-arrow">↓</div>
+    <div class="chain-step"><div class="chain-num">3</div><div><strong>Long run:</strong> SRAS shifts left until economy returns to LRAS (Yf). Output returns to potential, unemployment returns to NRU — but at a <em>higher price level</em> than before. The only lasting effect of the demand stimulus is inflation.</div></div>
+    <div class="chain-arrow">↓</div>
+    <div class="chain-step"><div class="chain-num">4</div><div><strong>Policy implication:</strong> Trying to hold output above potential permanently requires ever-accelerating inflation — the foundation of the Natural Rate Hypothesis and LRPC being vertical.</div></div>
+  </div>
+</div>
+
+<h3 class="section-title">Supply-Side Policies</h3>
+<p>Supply-side policies aim to shift SRAS and/or LRAS rightward, increasing productive capacity. They include: lower marginal tax rates (increase work and investment incentives), deregulation (lower production costs → SRAS right), investment in infrastructure and education (increases productivity → LRAS right), and free trade agreements (improve resource allocation and technology transfer).</p>
+<p>The long-run effect: LRAS shifts right → higher potential GDP at the same or lower price level — the ideal outcome that avoids the inflation cost of demand-side expansion.</p>
+
+<h3 class="section-title">Deficits, Surpluses, and the National Debt</h3>
+<table class="cmp-table">
+  <thead><tr><th>Concept</th><th>Definition</th><th>Key relationship</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Budget deficit</strong></td><td>Annual: G > T in a given year</td><td>Requires borrowing → adds to national debt</td></tr>
+    <tr><td><strong>Budget surplus</strong></td><td>Annual: T > G in a given year</td><td>Can be used to pay down national debt</td></tr>
+    <tr><td><strong>National debt</strong></td><td>Cumulative total of all past deficits minus surpluses</td><td>Outstanding stock vs. annual flow of deficit</td></tr>
+  </tbody>
+</table>
+
+<div class="callout callout-worked">
+  <div class="callout-label">🧮 Worked Problem — Complete Policy Chain (FRQ-Style)</div>
+  <div class="worked-step"><div class="worked-n">Q</div><div class="worked-text"><strong>Scenario:</strong> The economy is in a recessionary gap. MPC = 0.8. GDP is $600B below full employment. (a) Describe the appropriate fiscal policy and calculate the required government spending increase. (b) Explain the crowding-out effect. (c) Show the effect on the loanable funds market. (d) Explain how monetary policy could work alongside fiscal policy to avoid crowding out.</div></div>
+  <div class="worked-step"><div class="worked-n">a</div><div class="worked-text">Expansionary fiscal policy: increase G. MPS = 0.2, Spending Multiplier = 1/0.2 = 5. Required ΔG = $600B ÷ 5 = <span class="worked-math">$120B spending increase</span>.</div></div>
+  <div class="worked-step"><div class="worked-n">b</div><div class="worked-text">Crowding-out: Government borrows $120B → Dm for loanable funds shifts right → real interest rate rises → private investment (I) falls → offsets some of the $600B AD increase. Net AD gain &lt; $600B. Xn also falls as dollar appreciates from higher interest rates.</div></div>
+  <div class="worked-step"><div class="worked-n">c</div><div class="worked-text">Loanable funds graph: Dm shifts right → real interest rate rises from r₁ to r₂ → quantity of loanable funds increases from Q₁ to Q₂. This higher rate chokes off private investment — the crowding-out effect is visible as the movement up the investment demand curve.</div></div>
+  <div class="worked-step"><div class="worked-n">d</div><div class="worked-text">Coordinated monetary policy: Fed simultaneously conducts OMO (buys bonds) → Ms shifts right in money market → nominal interest rate falls → offsets the rise in real rates from fiscal borrowing → investment is not crowded out → full multiplier effect of fiscal policy is preserved.</div></div>
+</div>
+
+<div class="pitfall-grid">
+  <div class="pitfall-card"><h4>Deficit ≠ debt</h4><p>The deficit is an annual flow (how much more we spend than collect this year). The national debt is the accumulated stock of all past deficits. A shrinking deficit still adds to the debt as long as it's positive.</p></div>
+  <div class="pitfall-card"><h4>LRAS unchanged by fiscal/monetary policy</h4><p>Standard fiscal and monetary policy shift AD. They do not shift LRAS — only supply-side policies (technology, resources, productivity) do. A key exam question: "Does this policy change potential GDP?" Answer: AD policies do not.</p></div>
+  <div class="pitfall-card"><h4>Short-run vs. long-run inflation</h4><p>Expansionary AD policy raises output AND prices in the short run. In the long run, output returns to Yf but the price level stays higher. Sustained AD stimulus → sustained inflation, not sustained growth.</p></div>
+  <div class="pitfall-card"><h4>Spending multiplier overstates real impact</h4><p>The textbook multiplier ignores crowding-out (I↓), net export offsetting (Xn↓), import leakages, and tax drains. Real-world fiscal multipliers are typically well below the theoretical maximum.</p></div>
+</div>
+</div><!-- end unit5 -->
+
+<!-- ════════════════════════════════════════════════════════════
+     UNIT 6
+════════════════════════════════════════════════════════════ -->
+<div class="unit-section" id="unit6">
+<div class="unit-header">
+  <div><div class="unit-num">Unit 6 · ~10–17% of exam</div><h2>Open Economy — International Trade &amp; Finance</h2></div>
+  <div class="unit-pct">~10–17%</div>
+</div>
+
+<h3 class="section-title">Exchange Rates — Appreciation vs. Depreciation</h3>
+
+<div class="formula-block">
+<span class="cm">// Exchange rate conversion example:</span>
+<br>$1 = 100 Yen, item costs 1,000 Yen → price in dollars = <span class="hi">1,000 ÷ 100 = $10</span>
+<br>
+<br><span class="cm">// If dollar APPRECIATES (strengthens): $1 buys MORE foreign currency</span>
+<br><span class="cm">// If dollar DEPRECIATES (weakens): $1 buys LESS foreign currency</span>
+</div>
+
+<table class="cmp-table">
+  <thead><tr><th>Exchange Rate Change</th><th>→ Exports</th><th>→ Imports</th><th>→ Xn</th><th>→ AD</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Dollar Appreciates</strong> (stronger $)</td><td>↓ (US goods costlier abroad)</td><td>↑ (foreign goods cheaper in US)</td><td>↓</td><td>↓</td></tr>
+    <tr><td><strong>Dollar Depreciates</strong> (weaker $)</td><td>↑ (US goods cheaper abroad)</td><td>↓ (foreign goods costlier in US)</td><td>↑</td><td>↑</td></tr>
+  </tbody>
+</table>
+
+<h3 class="section-title">Determinants of Exchange Rates</h3>
+<p>The exchange rate is determined in the foreign exchange (forex) market by the supply of and demand for a currency. The demand for US dollars comes primarily from foreigners needing dollars to buy US goods, services, and financial assets.</p>
+
+<table class="cmp-table">
+  <thead><tr><th>Factor</th><th>Effect on Dollar Demand</th><th>→ Dollar value</th></tr></thead>
+  <tbody>
+    <tr><td>US interest rates rise relative to foreign rates</td><td>Foreign investors buy more US bonds → demand for $ ↑</td><td>Appreciates</td></tr>
+    <tr><td>US inflation rises relative to foreign inflation</td><td>US goods more expensive → foreigners buy less → demand for $ ↓</td><td>Depreciates</td></tr>
+    <tr><td>Foreign income rises</td><td>Foreigners can afford more US exports → demand for $ ↑</td><td>Appreciates</td></tr>
+    <tr><td>US consumer tastes shift toward foreign goods</td><td>More imports → supply of $ in forex market ↑</td><td>Depreciates</td></tr>
+    <tr><td>Speculation that dollar will rise</td><td>Investors buy dollars now → demand ↑</td><td>Appreciates</td></tr>
+  </tbody>
+</table>
+
+<div class="graph-wrap">
+<svg width="100%" viewBox="0 0 560 260" role="img">
+  <title>Foreign exchange market for US dollars</title>
+  <desc>Supply and demand for dollars in forex market with equilibrium exchange rate</desc>
+  <defs><marker id="a5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+
+  <line x1="50" y1="20" x2="50" y2="230" stroke="#0f0e0c" stroke-width="1.3" marker-end="url(#a5)"/>
+  <line x1="50" y1="230" x2="510" y2="230" stroke="#0f0e0c" stroke-width="1.3" marker-end="url(#a5)"/>
+  <text x="280" y="252" text-anchor="middle" font-family="'Inter',sans-serif" font-size="12" fill="#3d3b35">Quantity of Dollars</text>
+  <text x="14" y="125" text-anchor="middle" font-family="'Inter',sans-serif" font-size="12" fill="#3d3b35" transform="rotate(-90,14,125)">Price of $ (in foreign currency)</text>
+
+  <!-- Supply of dollars (upward) — Americans supplying dollars to buy imports -->
+  <path d="M 80 220 C 180 160, 350 90, 480 50" stroke="#1a5276" stroke-width="2" fill="none"/>
+  <text x="465" y="45" font-family="'DM Mono',monospace" font-size="10" fill="#1a5276">S$</text>
+
+  <!-- Demand for dollars (downward) — foreigners demanding dollars -->
+  <path d="M 80 45 C 200 110, 360 185, 490 220" stroke="#c0392b" stroke-width="2" fill="none"/>
+  <text x="475" y="220" font-family="'DM Mono',monospace" font-size="10" fill="#c0392b">D$</text>
+
+  <!-- Equilibrium -->
+  <circle cx="275" cy="133" r="5" fill="#1e8449"/>
+  <line x1="50" y1="133" x2="275" y2="133" stroke="#1e8449" stroke-dasharray="3 2" stroke-width="1"/>
+  <line x1="275" y1="133" x2="275" y2="230" stroke="#1e8449" stroke-dasharray="3 2" stroke-width="1"/>
+  <text x="43" y="136" font-family="'DM Mono',monospace" font-size="10" fill="#1e8449" text-anchor="end">Pe</text>
+  <text x="272" y="244" font-family="'DM Mono',monospace" font-size="10" fill="#1e8449" text-anchor="middle">Qe</text>
+
+  <!-- Annotations -->
+  <text x="330" y="75" font-family="'Inter',sans-serif" font-size="10" fill="#1a5276">S$ = Americans buying imports</text>
+  <text x="330" y="88" font-family="'Inter',sans-serif" font-size="10" fill="#1a5276">(supplying dollars)</text>
+  <text x="95" y="130" font-family="'Inter',sans-serif" font-size="10" fill="#c0392b">D$ = Foreigners buying</text>
+  <text x="95" y="143" font-family="'Inter',sans-serif" font-size="10" fill="#c0392b">US goods &amp; assets</text>
+</svg>
+<div class="graph-caption">Fig 6.1 — Foreign exchange market for US dollars. Pe = equilibrium exchange rate (price of dollars in foreign currency). D$ increases when US interest rates rise or foreigners buy more US goods → dollar appreciates.</div>
+</div>
+
+<h3 class="section-title">The Balance of Payments</h3>
+
+<table class="cmp-table">
+  <thead><tr><th>Account</th><th>What it measures</th><th>Examples</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Current Account</strong></td><td>Trade in goods (merchandise) and services, plus income flows and transfers</td><td>Exports of Boeing planes (+), imports of German cars (−), interest income from foreign investments</td></tr>
+    <tr><td><strong>Capital/Financial Account</strong></td><td>Cross-border purchases/sales of financial assets and direct investment</td><td>Foreign purchase of US Treasury bonds (+), US firm buying a factory in Mexico (−)</td></tr>
+    <tr><td><strong>Balance</strong></td><td>Current + Capital accounts must sum to zero (by accounting identity)</td><td>Current account deficit → capital account surplus (and vice versa)</td></tr>
+  </tbody>
+</table>
+
+<div class="callout callout-mechanism">
+  <div class="callout-label">📐 Why Current + Capital Account = Zero</div>
+  <p style="margin:0">Every international transaction has two sides. When the US imports a Toyota (current account debit), the Japanese automaker receives dollars. Those dollars are either spent on US goods (current account credit) or invested in US financial assets (capital account credit). The double-entry accounting ensures the accounts always balance. A persistent US current account deficit means the US is borrowing (capital account surplus) — running as the world's net debtor, financing consumption with foreign investment in US assets.</p>
+</div>
+
+<h3 class="section-title">Complete Policy Transmission Chain — Cross-Market Analysis</h3>
+
+<div class="callout callout-worked">
+  <div class="callout-label">🧮 Worked Problem — Full Chain: Fiscal Policy → All Markets</div>
+  <div class="worked-step"><div class="worked-n">Q</div><div class="worked-text"><strong>Scenario:</strong> The government increases spending by $200B to close a recessionary gap (MPS = 0.25). Trace the complete chain of effects across the loanable funds market, money market, AD-AS model, forex market, and balance of payments.</div></div>
+  <div class="worked-step"><div class="worked-n">1</div><div class="worked-text"><strong>AD-AS (direct):</strong> G↑ $200B, multiplier = 4 → AD shifts right by up to $800B. RGDP↑, Price Level↑, Unemployment↓.</div></div>
+  <div class="worked-step"><div class="worked-n">2</div><div class="worked-text"><strong>Loanable Funds Market:</strong> Government borrowing → Dm shifts right → real interest rate rises. Private investment partially crowded out (I↓). Net AD gain &lt; $800B.</div></div>
+  <div class="worked-step"><div class="worked-n">3</div><div class="worked-text"><strong>Forex Market:</strong> Higher US real interest rates → foreign investors demand more US bonds → D$ shifts right → dollar <span class="hl-red">appreciates</span>.</div></div>
+  <div class="worked-step"><div class="worked-n">4</div><div class="worked-text"><strong>Trade Effects:</strong> Stronger dollar → US exports more expensive abroad (exports ↓) → imports cheaper in US (imports ↑) → <span class="worked-math">Xn decreases</span>. This further offsets the fiscal stimulus — net exports crowd out AD.</div></div>
+  <div class="worked-step"><div class="worked-n">5</div><div class="worked-text"><strong>Balance of Payments:</strong> Trade deficit widens (current account more negative). Foreign investment in US assets increases (capital account more positive). The two offset — balance of payments remains balanced.</div></div>
+  <div class="worked-step"><div class="worked-n">6</div><div class="worked-text"><strong>Net Result:</strong> AD increases by less than the full multiplier (crowding-out of I and Xn). Economy moves toward full employment, but at a higher price level, higher interest rates, an appreciated dollar, and a wider trade deficit.</div></div>
+</div>
+
+<h3 class="section-title">Monetary Policy — Complete Cross-Market Transmission</h3>
+
+<div class="callout callout-mechanism">
+  <div class="callout-label">📐 Expansionary Monetary Policy → Complete Chain</div>
+  <div class="chain">
+    <div class="chain-step"><div class="chain-num">1</div><div>Fed buys bonds → Bank reserves increase → Ms shifts right in money market → nominal interest rate falls.</div></div>
+    <div class="chain-arrow">↓</div>
+    <div class="chain-step"><div class="chain-num">2</div><div>Lower interest rates → Investment (I) increases (move down investment demand curve) → AD shifts right.</div></div>
+    <div class="chain-arrow">↓</div>
+    <div class="chain-step"><div class="chain-num">3</div><div>Lower US interest rates → foreign investors less attracted to US assets → D$ decreases in forex → dollar <span class="hl-green">depreciates</span>.</div></div>
+    <div class="chain-arrow">↓</div>
+    <div class="chain-step"><div class="chain-num">4</div><div>Weaker dollar → US exports cheaper abroad (X↑) → foreign goods costlier in US (M↓) → Xn increases → additional boost to AD.</div></div>
+    <div class="chain-arrow">↓</div>
+    <div class="chain-step"><div class="chain-num">5</div><div>Unlike fiscal expansion, monetary expansion does NOT raise real interest rates → no crowding-out of private investment. AD impact is cleaner, but monetary policy has its own limitations (can't force borrowing, lags in effect).</div></div>
+  </div>
+</div>
+
+<div class="pitfall-grid">
+  <div class="pitfall-card"><h4>Fiscal expansion → dollar appreciates</h4><p>Higher real rates from government borrowing attract foreign capital → D$ rises → dollar strengthens. Monetary expansion does the opposite — lower rates weaken the dollar.</p></div>
+  <div class="pitfall-card"><h4>Current ≠ capital balance</h4><p>A trade deficit (current account) is always matched by a capital account surplus. They sum to zero by accounting identity — not a coincidence.</p></div>
+  <div class="pitfall-card"><h4>Strong dollar hurts exports</h4><p>A stronger (appreciated) dollar makes US goods more expensive to foreigners — exports fall. This is counterintuitive to students who think "stronger" is always better for the economy.</p></div>
+  <div class="pitfall-card"><h4>Monetary policy has opposite forex effect vs. fiscal</h4><p>Expansionary fiscal → higher rates → dollar appreciates → Xn falls (partially offsets AD). Expansionary monetary → lower rates → dollar depreciates → Xn rises (amplifies AD). These always move in opposite directions.</p></div>
+</div>
+
+<h3 class="section-title">Master Summary: Policy Effects Comparison</h3>
+<table class="cmp-table">
+  <thead><tr><th>Policy</th><th>Interest Rates</th><th>Investment</th><th>Dollar</th><th>Net Exports</th><th>AD Effect</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Expansionary Fiscal (↑G or ↓T)</strong></td><td>↑ (crowding out)</td><td>↓ (crowded out)</td><td>Appreciates</td><td>↓</td><td>↑ (offset by I↓ &amp; Xn↓)</td></tr>
+    <tr><td><strong>Contractionary Fiscal (↓G or ↑T)</strong></td><td>↓</td><td>↑</td><td>Depreciates</td><td>↑</td><td>↓ (offset by I↑ &amp; Xn↑)</td></tr>
+    <tr><td><strong>Expansionary Monetary (↓rates)</strong></td><td>↓</td><td>↑</td><td>Depreciates</td><td>↑</td><td>↑ (amplified by Xn↑)</td></tr>
+    <tr><td><strong>Contractionary Monetary (↑rates)</strong></td><td>↑</td><td>↓</td><td>Appreciates</td><td>↓</td><td>↓ (amplified by Xn↓)</td></tr>
+  </tbody>
+</table>
+
+</div><!-- end unit6 -->
+
+<div style="margin-top:3rem;padding:1.5rem;background:var(--paper-2);border-radius:var(--r);border:1px solid var(--paper-3);">
+  <div style="font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);margin-bottom:.5rem;">Study Guide Complete</div>
+  <div style="font-family:var(--serif);font-size:1.2rem;color:var(--ink);margin-bottom:.5rem;">AP Macroeconomics — All 6 Units</div>
+  <div style="font-size:13px;color:var(--ink-3);">Units 1–6 · PPC · GDP · Unemployment · AD-AS · Phillips Curve · Money &amp; Banking · Fiscal &amp; Monetary Policy · International Trade &amp; Finance · Forex · Balance of Payments · All formulas, mechanisms, worked problems, and edge cases.</div>
+</div>
+
+</body>
+</html>
